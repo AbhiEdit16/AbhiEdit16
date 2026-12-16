@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abhishek Gaikwad</h1>
 <h3 align="center">Mern Stack Developer | Java Fullstack | SA @Microsoft | CA @MyGovIndia | FY BCA Student</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abhiedit16&label=Profile%20views&color=0e75b6&style=flat" alt="abhiedit16" /> </p>
-
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abhiedit16" alt="abhiedit16" /></a> </p>
 
 - 🔭 I’m currently working on [Final Year Project](https://github.com/AbhiEdit16/FYProject.git)
@@ -24,7 +22,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/abhishek-gaikwad-712105332" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhishek-gaikwad-712105332" height="30" width="40" /></a>
-<a href="https://instagram.com/abhigx._16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhigx._16" height="30" width="40" /></a>
+<a href="https://instagram.com/abhigx_16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhigx_16" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/abhiedit16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="abhiedit16" height="30" width="40" /></a>
 </p>
 
