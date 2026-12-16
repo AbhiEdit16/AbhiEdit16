@@ -98,19 +98,19 @@ AI Agents · Intelligent Automation · Backend Architecture · Cloud Technologie
 - **Event Lead & Host** – Microsoft Dev Days, Chikodi.
 - **Hackathon Contributor** – Participated in collaborative engineering and innovation events.
 
-### `05` / GitHub Analytics
+### `05` / Developer Activity
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbhiEdit16&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiEdit16&layout=compact&hide_border=true&theme=transparent" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiEdit16&bg_color=00000000&color=539BF5&line=539BF5&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" />
 </p>
 
 <p align="center">
-<img width="70%" src="https://streak-stats.demolab.com?user=AbhiEdit16&theme=transparent&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AbhiEdit16&show_icons=true&hide_border=true&bg_color=00000000&title_color=539BF5&icon_color=539BF5&text_color=ADBAC7&hide=contribs&rank_icon=percentile" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiEdit16&layout=donut&hide_border=true&bg_color=00000000&title_color=539BF5&text_color=ADBAC7" width="40%" />
 </p>
 
 <p align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiEdit16&theme=github-compact&hide_border=true" />
+  <img src="https://komarev.com/ghpvc/?username=AbhiEdit16&style=flat&color=539BF5&label=PROFILE+VISITS" />
 </p>
 
 ### `06` / Let's Connect
