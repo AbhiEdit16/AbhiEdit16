@@ -1,132 +1,195 @@
- <h1 align="center">Abhishek Gaikwad</h1>
+ <div align="center">
 
-<h3 align="center">Building software. Exploring AI. Solving real-world problems.</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,100:172E50&height=180&section=header&text=Abhishek%20Gaikwad&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Java%20%7C%20MERN%20%7C%20AI&descSize=15&descAlignY=65&animation=fadeIn" width="100%" />
 
-<p align="center">
-  <a href="https://github.com/AbhiEdit16">
-    <img src="https://img.shields.io/badge/GitHub-AbhiEdit16-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/abhishek-gaikwad-712105332">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://portfolio-three-orpin-27.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=900&color=539BF5&center=true&vCenter=true&width=650&lines=Building+real-world+software+solutions.;Developing+with+Java+%26+MERN+Stack.;Exploring+AI+Agents+%26+Intelligent+Systems.;Turning+ideas+into+working+software." />
+
+<br/>
+
+<a href="https://github.com/AbhiEdit16">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/abhishek-gaikwad-712105332">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://portfolio-three-orpin-27.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-### `01` / About Me
+## About
 
-I'm **Abhishek Gaikwad**, a Computer Applications graduate and software developer interested in building scalable applications, intelligent systems, and practical digital solutions.
+I'm **Abhishek Gaikwad**, a Computer Applications graduate and software developer passionate about engineering practical solutions through code.
 
-My development journey revolves around combining strong programming fundamentals with modern full-stack technologies and AI-powered development.
+I enjoy working across frontend, backend, databases and emerging AI technologies. My goal is to build applications that solve real problems while continuously improving my engineering fundamentals.
 
-- Software development with Java and the MERN stack.
-- Building backend systems, REST APIs, and database-driven applications.
-- Exploring AI agents, intelligent automation, and AI-powered applications.
-- Participating in hackathons and collaborative engineering projects.
+- Building full-stack applications using Java and MERN.
+- Developing backend services and REST APIs.
+- Exploring AI agents, automation and intelligent applications.
+- Learning system design, DSA and software engineering fundamentals.
 - Microsoft Student Ambassador Associate.
 
-**Currently focused on:** Java Full Stack Development, Data Structures & Algorithms, Backend Engineering, CS Fundamentals, and AI-powered systems.
+<br/>
 
-### `02` / Tech Stack
+## Engineering Stack
 
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,python,c,html,css" />
-</p>
-
-**Frontend & Backend**
+**01 — Programming**
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,spring,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=java,js,python,c" />
 </p>
 
-**Databases & Development Tools**
+**02 — Application Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,flask,html,css,bootstrap,tailwind" />
+</p>
+
+**03 — Data & Developer Tools**
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vscode,idea,figma" />
 </p>
 
-**Exploring**
+**04 — Exploring Technologies**
 
 <p>
 <img src="https://skillicons.dev/icons?i=docker,aws,azure,gcp" />
 </p>
 
-AI Agents · Intelligent Automation · Backend Architecture · Cloud Technologies
+AI Agents · Intelligent Automation · Backend Engineering
 
-### `03` / Featured Projects
+---
+
+## Selected Projects
 
 <table>
 <tr>
-<td width="50%">
-<h3>CivicSense</h3>
-<p>AI-powered digital grievance management and smart service tracking platform.</p>
-<p><b>Focus:</b> Backend APIs, Flask NLP, grievance processing and intelligent classification.</p>
-<a href="https://civic-sense-tau.vercel.app/">Live Project ↗</a>
+<td width="50%" valign="top">
+
+### 01. CivicSense
+
+AI-powered digital grievance management and smart service tracking system.
+
+**Core work**
+- Backend API development
+- Flask-based NLP
+- Grievance classification
+- Citizen and authority workflows
+
+<a href="https://civic-sense-tau.vercel.app/">↗ Live Application</a>
+
 </td>
-<td width="50%">
-<h3>RoadPulse AI – Axentra</h3>
-<p>An AI-oriented solution developed around intelligent road and mobility systems.</p>
-<p><b>Focus:</b> Hackathon engineering, application development and problem solving.</p>
-<a href="https://axentra-nine.vercel.app/">Live Project ↗</a>
+<td width="50%" valign="top">
+
+### 02. RoadPulse AI — Axentra
+
+A hackathon project focused on intelligent road and mobility solutions.
+
+**Core work**
+- Application development
+- Problem-solving
+- Collaborative engineering
+
+<a href="https://axentra-nine.vercel.app/">↗ Live Application</a>
+
 </td>
 </tr>
 <tr>
-<td width="50%">
-<h3>Attendance Management System</h3>
-<p>A role-based attendance management application with separate user panels.</p>
-<p><b>Stack:</b> JSP, MySQL and Java.</p>
-<a href="https://github.com/AbhiEdit16/attendance-system">Source Code ↗</a>
+<td width="50%" valign="top">
+
+### 03. Attendance Management System
+
+Role-based attendance management application developed using Java web technologies.
+
+**Core work**
+- JSP and JDBC
+- MySQL database
+- Teacher, Student and Principal panels
+
+<a href="https://github.com/AbhiEdit16/attendance-system">↗ Source Code</a>
+
 </td>
-<td width="50%">
-<h3>Final Year Project</h3>
-<p>Academic software development project involving application design and implementation.</p>
-<p><b>Focus:</b> Full-stack development and practical engineering.</p>
-<a href="https://github.com/AbhiEdit16/FYProject">Repository ↗</a>
+<td width="50%" valign="top">
+
+### 04. Final Year Project
+
+Academic software project focused on practical application development.
+
+**Focus**
+- Application architecture
+- Software implementation
+- Collaborative development
+
+<a href="https://github.com/AbhiEdit16/FYProject">↗ Repository</a>
+
 </td>
 </tr>
 </table>
 
-### `04` / Achievements & Community
+---
 
-- **Runner-Up** – National Level KLE Hackathon, Technova.
-- **Microsoft Student Ambassador Associate** – Microsoft Learn community.
-- **Event Lead & Host** – Microsoft Dev Days, Chikodi.
-- **Hackathon Contributor** – Participated in collaborative engineering and innovation events.
+## Beyond the Code
 
-### `05` / GitHub Analytics
+| Recognition | Achievement |
+|:---|:---|
+| Hackathon | Runner-Up — National Level KLE Hackathon, Technova |
+| Community | Microsoft Student Ambassador Associate |
+| Leadership | Event Lead & Host — Microsoft Dev Days |
+| Innovation | Hackathon projects and collaborative engineering |
 
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbhiEdit16&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiEdit16&layout=compact&hide_border=true&theme=transparent" />
-</p>
+---
 
-<p align="center">
-<img width="70%" src="https://streak-stats.demolab.com?user=AbhiEdit16&theme=transparent&hide_border=true" />
-</p>
+## Developer Activity
 
-<p align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiEdit16&theme=github-compact&hide_border=true" />
-</p>
+<div align="center">
 
-### `06` / Let's Connect
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiEdit16&bg_color=00000000&color=539BF5&line=539BF5&point=539BF5&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" />
 
-<p align="center">
-<a href="mailto:abhisheksgayakwad237@gmail.com">Email</a> •
-<a href="https://www.linkedin.com/in/abhishek-gaikwad-712105332">LinkedIn</a> •
-<a href="https://github.com/AbhiEdit16">GitHub</a> •
-<a href="https://portfolio-three-orpin-27.vercel.app/">Portfolio</a> •
-<a href="https://www.hackerrank.com/abhiedit16">HackerRank</a>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=AbhiEdit16&show_icons=true&hide_border=true&bg_color=00000000&title_color=539BF5&icon_color=539BF5&text_color=8B949E&rank_icon=percentile" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiEdit16&layout=donut&hide_border=true&bg_color=00000000&title_color=539BF5&text_color=8B949E" width="40%" />
 
-<p align="center">
-<i>"Turning ideas into working software, one commit at a time."</i>
-</p>
+</div>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=AbhiEdit16&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
-</p>
+---
+
+## Let's Connect
+
+<div align="center">
+
+### Have an idea? Let's build something meaningful.
+
+Interested in software engineering, collaborative projects, hackathons and innovative technology.
+
+<br/>
+
+<a href="mailto:abhisheksgayakwad237@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/abhishek-gaikwad-712105332">LINKEDIN</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/AbhiEdit16">GITHUB</a>
+&nbsp; · &nbsp;
+<a href="https://portfolio-three-orpin-27.vercel.app/">PORTFOLIO</a>
+&nbsp; · &nbsp;
+<a href="https://www.hackerrank.com/abhiedit16">HACKERRANK</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=AbhiEdit16&style=flat-square&color=2563EB&label=VISITORS" />
+
+<br/><br/>
+
+<sub>Designed with curiosity. Built with code. Driven by continuous learning.</sub>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172E50,100:101827&height=90&section=footer" width="100%" />
