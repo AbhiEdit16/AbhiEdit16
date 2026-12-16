@@ -1,30 +1,132 @@
-<h1 align="center">Hi 👋, I'm Abhishek Gaikwad</h1>
-<h3 align="center">Mern Stack Developer | Java Fullstack | SA @Microsoft | CA @MyGovIndia | FY BCA Student</h3>
+ <h1 align="center">Abhishek Gaikwad</h1>
 
-- 🔭 I’m currently working on [Final Year Project](https://github.com/AbhiEdit16/FYProject.git)
+<h3 align="center">Building software. Exploring AI. Solving real-world problems.</h3>
 
-- 🌱 I’m currently learning **Java FullStack**
-
-- 🤝 I’m looking for help with [College Attendance Management System](https://github.com/AbhiEdit16/attendance-system.git)
-
-- 👨‍💻 All of my projects are available at [https://portfolio-three-orpin-27.vercel.app/](https://portfolio-three-orpin-27.vercel.app/)
-
-- 📝 I regularly write articles on [https://www.linkedin.com/in/abhishek-gaikwad-712105332](https://www.linkedin.com/in/abhishek-gaikwad-712105332)
-
-- 💬 Ask me about **MERN Stack**
-
-- 📫 How to reach me **abhisheksgayakwad237@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/11K7tgQGPImiqNntHIdKt5jM1eyZForJ8/view?usp=drive_link](https://drive.google.com/file/d/11K7tgQGPImiqNntHIdKt5jM1eyZForJ8/view?usp=drive_link)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abhishek-gaikwad-712105332" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhishek-gaikwad-712105332" height="30" width="40" /></a>
-<a href="https://instagram.com/abhigx_16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhigx_16" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/abhiedit16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="abhiedit16" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/AbhiEdit16">
+    <img src="https://img.shields.io/badge/GitHub-AbhiEdit16-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhishek-gaikwad-712105332">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://portfolio-three-orpin-27.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=abhiedit16&show_icons=true&locale=en&layout=compact" alt="abhiedit16" /></p>
+### `01` / About Me
+
+I'm **Abhishek Gaikwad**, a Computer Applications graduate and software developer interested in building scalable applications, intelligent systems, and practical digital solutions.
+
+My development journey revolves around combining strong programming fundamentals with modern full-stack technologies and AI-powered development.
+
+- Software development with Java and the MERN stack.
+- Building backend systems, REST APIs, and database-driven applications.
+- Exploring AI agents, intelligent automation, and AI-powered applications.
+- Participating in hackathons and collaborative engineering projects.
+- Microsoft Student Ambassador Associate.
+
+**Currently focused on:** Java Full Stack Development, Data Structures & Algorithms, Backend Engineering, CS Fundamentals, and AI-powered systems.
+
+### `02` / Tech Stack
+
+**Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,python,c,html,css" />
+</p>
+
+**Frontend & Backend**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,spring,bootstrap,tailwind" />
+</p>
+
+**Databases & Development Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vscode,idea,figma" />
+</p>
+
+**Exploring**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,azure,gcp" />
+</p>
+
+AI Agents · Intelligent Automation · Backend Architecture · Cloud Technologies
+
+### `03` / Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3>CivicSense</h3>
+<p>AI-powered digital grievance management and smart service tracking platform.</p>
+<p><b>Focus:</b> Backend APIs, Flask NLP, grievance processing and intelligent classification.</p>
+<a href="https://civic-sense-tau.vercel.app/">Live Project ↗</a>
+</td>
+<td width="50%">
+<h3>RoadPulse AI – Axentra</h3>
+<p>An AI-oriented solution developed around intelligent road and mobility systems.</p>
+<p><b>Focus:</b> Hackathon engineering, application development and problem solving.</p>
+<a href="https://axentra-nine.vercel.app/">Live Project ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>Attendance Management System</h3>
+<p>A role-based attendance management application with separate user panels.</p>
+<p><b>Stack:</b> JSP, MySQL and Java.</p>
+<a href="https://github.com/AbhiEdit16/attendance-system">Source Code ↗</a>
+</td>
+<td width="50%">
+<h3>Final Year Project</h3>
+<p>Academic software development project involving application design and implementation.</p>
+<p><b>Focus:</b> Full-stack development and practical engineering.</p>
+<a href="https://github.com/AbhiEdit16/FYProject">Repository ↗</a>
+</td>
+</tr>
+</table>
+
+### `04` / Achievements & Community
+
+- **Runner-Up** – National Level KLE Hackathon, Technova.
+- **Microsoft Student Ambassador Associate** – Microsoft Learn community.
+- **Event Lead & Host** – Microsoft Dev Days, Chikodi.
+- **Hackathon Contributor** – Participated in collaborative engineering and innovation events.
+
+### `05` / GitHub Analytics
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbhiEdit16&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiEdit16&layout=compact&hide_border=true&theme=transparent" />
+</p>
+
+<p align="center">
+<img width="70%" src="https://streak-stats.demolab.com?user=AbhiEdit16&theme=transparent&hide_border=true" />
+</p>
+
+<p align="center">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiEdit16&theme=github-compact&hide_border=true" />
+</p>
+
+### `06` / Let's Connect
+
+<p align="center">
+<a href="mailto:abhisheksgayakwad237@gmail.com">Email</a> •
+<a href="https://www.linkedin.com/in/abhishek-gaikwad-712105332">LinkedIn</a> •
+<a href="https://github.com/AbhiEdit16">GitHub</a> •
+<a href="https://portfolio-three-orpin-27.vercel.app/">Portfolio</a> •
+<a href="https://www.hackerrank.com/abhiedit16">HackerRank</a>
+</p>
+
+<p align="center">
+<i>"Turning ideas into working software, one commit at a time."</i>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=AbhiEdit16&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
+</p>
